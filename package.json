@@ -1,0 +1,45 @@
+{
+  "name": "emotion-detector",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "情绪判定机：零依赖纯 TypeScript 中文离线情感、腮红、语速与 TTS 约束引擎；支持映射表自由增添/替换/修改，可通过投喂模型语料或发言记录经 AI+人工标注迭代提升个性化准确率。",
+  "keywords": [
+    "emotion-detection",
+    "sentiment-analysis",
+    "chinese-nlp",
+    "acg",
+    "roleplay",
+    "galgame",
+    "ai-chat",
+    "aho-corasick",
+    "viterbi",
+    "tts",
+    "stream-pacer",
+    "typescript",
+    "zero-dependency"
+  ],
+  "license": "MIT",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./emotion-engine": "./src/emotion-engine.ts",
+    "./utterance": "./src/utterance.ts",
+    "./stage-prosody-engine": "./src/stage-prosody-engine.ts",
+    "./stream-pacer": "./src/stream-pacer.ts",
+    "./text-zone-mask": "./src/text-zone-mask.ts",
+    "./emotion-automaton": "./src/emotion-automaton.ts",
+    "./text-stage-mapping": "./src/text-stage-mapping.ts"
+  },
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "demo": "node examples/demo.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}
