@@ -305,6 +305,15 @@ schat-emotion-engine/
 
 ---
 
+## 作者与致谢（Authors & Credits）
+
+- **项目作者**：[@tunnel-visions](https://github.com/tunnel-visions)（架构设计、语料标注、规则调优与维护）
+- **AI 协作伙伴**：
+  - **Antigravity (Gemini / Google DeepMind)** — 模块解耦拆包、工程实现、测试与文档编写
+  - **GPT (OpenAI)** — 情感规则体系设计、语料分析与迭代协作
+
+---
+
 ## License
 
 [MIT](./LICENSE)

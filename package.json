@@ -19,6 +19,12 @@
     "zero-dependency"
   ],
   "license": "MIT",
+  "author": "tunnel-visions",
+  "contributors": [
+    "tunnel-visions",
+    "Antigravity (Gemini / Google DeepMind)",
+    "GPT (OpenAI)"
+  ],
   "main": "./src/index.ts",
   "types": "./src/index.ts",
   "exports": {
